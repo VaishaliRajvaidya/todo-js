@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <!-- ✅ Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+  <!-- Form -->
+  <form class="max-w-lg mx-auto bg-[conic-gradient(at_right,_var(--tw-gradient-stops))] from-[#9ca3af] via-[#4b5563] to-[#1e40af] p-5  mt-10">
+    <div class="w-full bg-gradient-to-r from-[#d1d5db] via-[#6b7280] to-[#374151] p-5 rounded-lg">
+      <h1 class="text-2xl text-white text-center mb-5">TO DO LIST</h1>
+
+      <label class="text-white block mb-2" for="task">Enter task:</label>
+      <input type="text" id="task" class="border p-2 w-full mb-3 rounded">
+
+      <button class="border p-2 bg-gradient-to-r from-[#6b7280] via-[#22c55e] to-[#4ade80] w-full sm:w-auto sm:px-5 rounded active:scale-95">
+        Add Task
+      </button>
+    </div>
+  </form>
+
+  <!-- Task List -->
+  <!-- Task List -->
+<ul class="list w-full max-w-lg mx-auto bg-[conic-gradient(at_right,_var(--tw-gradient-stops))] from-[#9ca3af] via-[#4b5563] to-[#1e40af] h-80 p-4 overflow-y-auto rounded mt-0">
+  <hr>
+</ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
